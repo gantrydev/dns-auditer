@@ -20,8 +20,8 @@
     },
     "tls_cert": {
       "status": "pass",
-      "message": "Certificate expires 2027-01-27",
-      "expires": "2027-01-27",
+      "message": "Certificate expires 2027-02-25",
+      "expires": "2027-02-25",
       "issuer": "Google Trust Services"
     },
     "tls_protocol": {
@@ -41,7 +41,7 @@
     },
     "ct_log": {
       "status": "warn",
-      "message": "Could not query Certificate Transparency logs: The read operation timed out"
+      "message": "Could not query Certificate Transparency logs: HTTP Error 502: Bad Gateway"
     },
     "caa": {
       "status": "warn",
@@ -77,7 +77,7 @@
     },
     "soa_consistency": {
       "status": "pass",
-      "message": "SOA serial consistent: 2418723849"
+      "message": "SOA serial consistent: 2423827131"
     }
   }
 }
