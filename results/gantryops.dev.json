@@ -40,8 +40,9 @@
       ]
     },
     "ct_log": {
-      "status": "warn",
-      "message": "Could not query Certificate Transparency logs: The read operation timed out"
+      "status": "pass",
+      "message": "Found 43 CT log entry/entries for this domain",
+      "fingerprint": "60ea2bb5050e050b37eeb05e529c03131fe0e1ca0a3dd4faf3e9a797e4a95eaf"
     },
     "caa": {
       "status": "warn",
